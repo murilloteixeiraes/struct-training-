@@ -22,7 +22,7 @@ struct tipo_pessoa{
   	int i;
   	
   	for(i=0;i<=TAM;i++){
-  	    printf("insira os dados (%d):\n", i+1);
+  	    printf("insira os dados (%d):\n", i);
   	    puts("nome:");
   	    scanf("%49[^\n]s", &lista[i].nome);
   	    fflush(stdin);
