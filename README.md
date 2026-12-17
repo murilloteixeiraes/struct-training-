@@ -1,17 +1,16 @@
+# Estudos em Linguagem C (`struct-training`)
 
----
+Repositório pessoal com exercícios e práticas desenvolvidas em linguagem **C**, focado no fortalecimento da lógica de programação, manipulação de dados e fundamentos de baixo nível.
 
-### Como colocar no seu GitHub agora
-Você tem duas opções rápidas:
+## Conteúdos praticados
+* Estruturas de repetição (`estrutura_de_repeticao.c`)
+* Uso e manipulação de *structs*
+* Lógica de programação e resolução de exercícios (`ex_2_2.c`, `ex_3_2.c`, `ex_4_1.c`, entre outros)
+* Depuração de código (`debugando.c`)
 
-* **Pelo site do GitHub (mais fácil):**
-  1. Na página do repositório `struct-training-`, clique em **Add file > Create new file**.
-  2. Digite exatamente `README.md` como nome do arquivo.
-  3. Cole o texto acima e clique em **Commit changes...**.
+## Como compilar e executar
+Para rodar qualquer um dos arquivos `.c` no terminal usando o **GCC**:
 
-* **Pelo Git Bash (na mesma pasta `~/Desktop/cod c/aulas_ex`):**
-  Crie o arquivo `README.md` dentro da pasta com esse conteúdo e rode:
-  ```bash
-  git add README.md
-  git commit -m "Adiciona README.md com descricao dos estudos em C"
-  git push origin main
+```bash
+gcc nome_do_arquivo.c -o programa
+./programa
